@@ -2,8 +2,8 @@
 #ifndef __LEDDISPLAYDRIVER__
 #define __LEDDISPLAYDRIVER__
 
-#include <arduino.h>
-#include <print.h>
+#include <Arduino.h>
+#include <Print.h>
 #include <inttypes.h>
 #include <stdio.h>
 

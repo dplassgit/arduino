@@ -40,7 +40,7 @@ void setup() {
   Serial.begin(115200);
 
   Serial.println("Hello 7seg Clock serial d1");
-  display.showTextScroll("Connecting D1....  ");
+  display.showTextScroll("Connecting 7Seg OTA");
 
   WiFi.begin(ssid, pass);               // send credentials
   Serial.println("Connecting");
